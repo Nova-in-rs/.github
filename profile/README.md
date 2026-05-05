@@ -25,6 +25,12 @@ Welcome to **Nova-in-rs** - a collection of self-hosted, Rust-based side project
 - **NovaOS** - [os.nova.in.rs](https://os.nova.in.rs) 💡  
   Opinionated NixOS configs for server and desktop setups with Hyprland and a custom UI, inspired by QuickShell.
 
+- **NovaURL** - [url.nova.in.rs](https://url.nova.in.rs) 🚧  
+  Fast URL shortener with API access, Rust/TS crates, and support for redirects, previews, and expiring links.
+
+- **NovaRecipes** - [recipes.nova.in.rs](https://recipes.nova.in.rs) 🚧  
+  Rust + Dioxus recipe platform targeting web/app, SurrealDB backend, and rich recipe features.
+
 ---
 
 ## Status
